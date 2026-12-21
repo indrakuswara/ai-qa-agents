@@ -1,0 +1,12 @@
+{
+  "name": "ai-qa-agents",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Human-gated multi-agent QA workflow, demo target UjiCatat",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "config": {
+    "argv": [
+      "/usr/bin/node",
+      "/home/hatch/workspace/ujicatat/node_modules/.bin/playwright",
+      "test",
+      "tests/001-public-share-and-login.spec.ts"
+    ],
+    "configFile": "/home/hatch/workspace/ai-qa-agents/playwright.config.ts",
+    "rootDir": "/home/hatch/workspace/ai-qa-agents/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/home/hatch/workspace/ai-qa-agents/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/home/hatch/workspace/ai-qa-agents/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/home/hatch/workspace/ai-qa-agents/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "/home/hatch/workspace/ai-qa-agents/tests",
+        "snapshotDir": "/home/hatch/workspace/ai-qa-agents/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://ujicatat.vercel.app",
+          "screenshot": "only-on-failure",
+          "trace": "retain-on-failure",
+          "launchOptions": {
+            "executablePath": "/home/hatch/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell"
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "evidence/run-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.0",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "001-public-share-and-login.spec.ts",
+      "file": "001-public-share-and-login.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "001 public share and login (signed out, read-only)",
+          "file": "001-public-share-and-login.spec.ts",
+          "line": 54,
+          "column": 6,
+          "specs": [
+            {
+              "title": "S1: signed-out visit to root redirects to login",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2254,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-21T09:30:02.097Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c9f873625e960d89a84-2a030577d249e9d39f42",
+              "file": "001-public-share-and-login.spec.ts",
+              "line": 55,
+              "column": 7
+            },
+            {
+              "title": "S2: login page presents the product and GitHub sign-in",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1583,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-21T09:30:04.638Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "login-page",
+                          "contentType": "image/png",
+                          "path": "/home/hatch/workspace/ai-qa-agents/test-results/001-public-share-and-login-bc523--product-and-GitHub-sign-in-chromium/attachments/login-page-25c3bb4e5274140f00aa3befe7f4c4f196974b89.png"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c9f873625e960d89a84-4c27e7bee59624b252e8",
+              "file": "001-public-share-and-login.spec.ts",
+              "line": 76,
+              "column": 7
+            },
+            {
+              "title": "S3: GitHub sign-in link targets the auth entry point, without signing in",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1044,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-21T09:30:06.248Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c9f873625e960d89a84-4b2afb3264f933933a00",
+              "file": "001-public-share-and-login.spec.ts",
+              "line": 101,
+              "column": 7
+            },
+            {
+              "title": "S4: invalid share token shows a clear unavailable message",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6623,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n\n    at /home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts:131:24",
+                        "location": {
+                          "file": "/home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts",
+                          "column": 24,
+                          "line": 131
+                        },
+                        "snippet": "  129 |     const response = await page.goto(\"/share/invalid-token-xyz\");\n  130 |     expect(response?.status()).toBe(404);\n> 131 |     await expect(page).toHaveTitle(\"Link not found · UjiCatat\");\n      |                        ^\n  132 |     await expect(\n  133 |       page.getByRole(\"heading\", { name: \"Link not found\" }),\n  134 |     ).toBeVisible();"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts",
+                            "column": 24,
+                            "line": 131
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n\n\n  129 |     const response = await page.goto(\"/share/invalid-token-xyz\");\n  130 |     expect(response?.status()).toBe(404);\n> 131 |     await expect(page).toHaveTitle(\"Link not found · UjiCatat\");\n      |                        ^\n  132 |     await expect(\n  133 |       page.getByRole(\"heading\", { name: \"Link not found\" }),\n  134 |     ).toBeVisible();\n    at /home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts:131:24"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-21T09:30:07.311Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/hatch/workspace/ai-qa-agents/test-results/001-public-share-and-login-b04cf-a-clear-unavailable-message-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/hatch/workspace/ai-qa-agents/test-results/001-public-share-and-login-b04cf-a-clear-unavailable-message-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/hatch/workspace/ai-qa-agents/test-results/001-public-share-and-login-b04cf-a-clear-unavailable-message-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts",
+                        "column": 24,
+                        "line": 131
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4c9f873625e960d89a84-dd2e62eab648fb367d9b",
+              "file": "001-public-share-and-login.spec.ts",
+              "line": 126,
+              "column": 7
+            },
+            {
+              "title": "S5: a second, differently shaped invalid token gets the same unavailable response",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6371,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n\n    at /home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts:149:24",
+                        "location": {
+                          "file": "/home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts",
+                          "column": 24,
+                          "line": 149
+                        },
+                        "snippet": "  147 |     const response = await page.goto(\"/share/revoked-token-xyz\");\n  148 |     expect(response?.status()).toBe(404);\n> 149 |     await expect(page).toHaveTitle(\"Link not found · UjiCatat\");\n      |                        ^\n  150 |     await expect(\n  151 |       page.getByRole(\"heading\", { name: \"Link not found\" }),\n  152 |     ).toBeVisible();"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts",
+                            "column": 24,
+                            "line": 149
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n\n\n  147 |     const response = await page.goto(\"/share/revoked-token-xyz\");\n  148 |     expect(response?.status()).toBe(404);\n> 149 |     await expect(page).toHaveTitle(\"Link not found · UjiCatat\");\n      |                        ^\n  150 |     await expect(\n  151 |       page.getByRole(\"heading\", { name: \"Link not found\" }),\n  152 |     ).toBeVisible();\n    at /home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts:149:24"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-21T09:30:15.035Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "/home/hatch/workspace/ai-qa-agents/test-results/001-public-share-and-login-35b19-e-same-unavailable-response-chromium/test-failed-1.png"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/home/hatch/workspace/ai-qa-agents/test-results/001-public-share-and-login-35b19-e-same-unavailable-response-chromium/error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/home/hatch/workspace/ai-qa-agents/test-results/001-public-share-and-login-35b19-e-same-unavailable-response-chromium/trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts",
+                        "column": 24,
+                        "line": 149
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "4c9f873625e960d89a84-8cd3703668ddf9eb0ac1",
+              "file": "001-public-share-and-login.spec.ts",
+              "line": 142,
+              "column": 7
+            },
+            {
+              "title": "S6: share path without a token does not expose anything",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1210,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-21T09:30:22.482Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c9f873625e960d89a84-50e6ce26004575cccabc",
+              "file": "001-public-share-and-login.spec.ts",
+              "line": 160,
+              "column": 7
+            },
+            {
+              "title": "S7: unknown path while signed out redirects to login with a return target",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1551,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-21T09:30:23.935Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c9f873625e960d89a84-0c60d1ab386cd0e71dd0",
+              "file": "001-public-share-and-login.spec.ts",
+              "line": 175,
+              "column": 7
+            },
+            {
+              "title": "S8: public pages expose no edit controls or private project data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1652,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-21T09:30:25.519Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "4c9f873625e960d89a84-bd2fa587cc94f753a5e0",
+              "file": "001-public-share-and-login.spec.ts",
+              "line": 197,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-21T09:30:01.095Z",
+    "duration": 26210.861999999997,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}
