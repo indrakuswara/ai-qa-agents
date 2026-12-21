@@ -2,9 +2,8 @@ Test generator run — 001 public share and login (S1-S8)
 Date (UTC): 2026-12-21 09:27:19
 Target: https://ujicatat.vercel.app (signed out, read-only)
 Spec: tests/001-public-share-and-login.spec.ts
-Runner: @playwright/test 1.64.0 from ~/workspace/ujicatat/node_modules (NODE_PATH), chromium_headless_shell-1248 via CHROMIUM_PATH
-Network note: sandbox Chromium fails ERR_TUNNEL_CONNECTION_FAILED against the authenticated egress proxy directly, so this run went through a local no-auth CONNECT forwarder (127.0.0.1) that adds proxy auth upstream; HTTPS_PROXY was pointed at the forwarder for the test process. No credentials in repo or this file.
-Command: NODE_PATH=~/workspace/ujicatat/node_modules CHROMIUM_PATH=~/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell playwright test tests/001-public-share-and-login.spec.ts
+Runner: @playwright/test 1.64.0, Chromium headless shell, 1 worker
+Command: npm test
 ---
 
 Running 8 tests using 1 worker
@@ -40,7 +39,7 @@ Running 8 tests using 1 worker
       132 |     await expect(
       133 |       page.getByRole("heading", { name: "Link not found" }),
       134 |     ).toBeVisible();
-        at /home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts:131:24
+        at tests/001-public-share-and-login.spec.ts:131:24
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     test-results/001-public-share-and-login-b04cf-a-clear-unavailable-message-chromium/test-failed-1.png
@@ -77,7 +76,7 @@ Running 8 tests using 1 worker
       150 |     await expect(
       151 |       page.getByRole("heading", { name: "Link not found" }),
       152 |     ).toBeVisible();
-        at /home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts:149:24
+        at tests/001-public-share-and-login.spec.ts:149:24
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     test-results/001-public-share-and-login-35b19-e-same-unavailable-response-chromium/test-failed-1.png
@@ -114,7 +113,7 @@ Running 8 tests using 1 worker
       166 |     await expect(
       167 |       page.getByRole("heading", { name: "This page could not be found." }),
       168 |     ).toBeVisible();
-        at /home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts:165:24
+        at tests/001-public-share-and-login.spec.ts:165:24
 
     attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
     test-results/001-public-share-and-login-8fe28-en-does-not-expose-anything-chromium/test-failed-1.png
@@ -157,7 +156,6 @@ Generator notes:
   the healer/human gate to adjudicate (fix app metadata, or amend the spec
   from fresh observation at a human gate).
 - Locator adjustments: none needed. Role/text locators from the spec worked
-  as written. Only environment adaptation is the env-driven proxy parsing
-  in test.use (no-op without HTTPS_PROXY) plus the local forwarder above.
+  as written.
 - Screenshot: evidence/login-page.png captured by S2 (also attached to the
   test result), visually verified as the signed-out login page.

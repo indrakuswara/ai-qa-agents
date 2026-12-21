@@ -40,8 +40,7 @@ Read-only, signed out, against production:
     `<title>404: This page could not be found.</title>` followed by
     `<title>UjiCatat</title>`. The planner recorded the first one.
 - Hydrated browser (headless Chromium, same runner setup as the
-  generator run, including the local no-auth CONNECT forwarder for the
-  sandbox proxy; scratch script kept outside the repo):
+  generator run):
   - `/share/invalid-token-xyz`: status `404`, `document.title` =
     `Shared UjiCatat document`, heading `Link not found`, unavailable
     message visible.

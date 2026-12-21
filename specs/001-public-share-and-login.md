@@ -4,8 +4,11 @@
 - Target: https://ujicatat.vercel.app
 - Role: test-planner (step 3 of `ORCHESTRATOR.md`)
 - Mode: read-only, signed-out, public surfaces only
-- Status: **awaiting Human gate 2 approval** — do not generate tests from
-  this plan until a human approves it (see the gate section at the end).
+- Status: **cycle executed, pending Human gate 3** — this plan passed
+  Human gate 2, tests were generated and run twice, Patch B was applied
+  at the gate, and the 2 remaining failures are the UjiCatat title bug.
+  Final approval is still Juple's at Human gate 3. See "Cycle status"
+  at the end of this file and `reports/001-sign-off.md`.
 
 ## Scope
 
@@ -225,3 +228,29 @@ test-generator writes any Playwright tests. Decisions needed at the gate:
    with an owner-issued share link.
 4. Confirm asserting the GitHub link without clicking it is sufficient
    for AC2 in this demo cycle.
+
+## Cycle status (final, 2026-12-21)
+
+This plan was approved at Human gate 2 and executed. Recorded here so
+the spec does not read as still awaiting approval:
+
+- Tests generated: `tests/001-public-share-and-login.spec.ts`, 8 tests
+  (S1 to S8) as planned.
+- Run 1 (generator): **5 passed, 3 failed** (S4, S5, S6), 31.6s. All
+  three failures were title-only; expected titles came from the
+  server-rendered HTML observed above, hydrated browser titles
+  differed. Evidence: `evidence/generator-run.txt`.
+- Healer diagnosis: S4/S5 are an app title inconsistency (heading
+  "Link not found", hydrated title "Shared UjiCatat document"),
+  test-side heal rejected; S6 was a spec-from-SSR error (duplicate
+  `<title>` tags), Patch B amended spec and test to expect the
+  hydrated title `UjiCatat`. See `reports/001-healer-proposal.md`.
+- Patch B was applied at the human gate as a proxy decision.
+- Rerun after Patch B: **6 passed, 2 failed**, 26.2s. The 2 remaining
+  failures (S4, S5) are the UjiCatat title bug on invalid share links,
+  deliberately not healed away; the tests pass unchanged once the app
+  metadata is fixed. Evidence: `evidence/run-results.json`.
+- **Human gate 3 is pending Juple**: confirm or overturn the proxy
+  heal decisions, decide fix-now or accept-known-failing for the title
+  bug, and approve the sign-off for merge or publish. Full report:
+  `reports/001-sign-off.md`.

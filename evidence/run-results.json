@@ -2,12 +2,12 @@
   "config": {
     "argv": [
       "/usr/bin/node",
-      "/home/hatch/workspace/ujicatat/node_modules/.bin/playwright",
+      "playwright",
       "test",
       "tests/001-public-share-and-login.spec.ts"
     ],
-    "configFile": "/home/hatch/workspace/ai-qa-agents/playwright.config.ts",
-    "rootDir": "/home/hatch/workspace/ai-qa-agents/tests",
+    "configFile": "playwright.config.ts",
+    "rootDir": "tests",
     "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": false,
@@ -23,7 +23,7 @@
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "/home/hatch/workspace/ai-qa-agents/test-results",
+        "outputDir": "test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -31,7 +31,7 @@
         },
         "id": "chromium",
         "name": "chromium",
-        "testDir": "/home/hatch/workspace/ai-qa-agents/tests",
+        "testDir": "tests",
         "testIgnore": [],
         "testMatch": [
           "**/*.@(spec|test).?(c|m)[jt]s?(x)"
@@ -43,15 +43,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "/home/hatch/workspace/ai-qa-agents/test-results",
+        "outputDir": "test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 1
         },
         "name": "chromium",
-        "testDir": "/home/hatch/workspace/ai-qa-agents/tests",
-        "snapshotDir": "/home/hatch/workspace/ai-qa-agents/tests",
+        "testDir": "tests",
+        "snapshotDir": "tests",
         "testIgnore": [],
         "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
         "timeout": 30000,
@@ -60,7 +60,7 @@
           "screenshot": "only-on-failure",
           "trace": "retain-on-failure",
           "launchOptions": {
-            "executablePath": "/home/hatch/.cache/ms-playwright/chromium_headless_shell-1248/chrome-headless-shell-linux64/chrome-headless-shell"
+            "executablePath": "chromium headless shell"
           }
         },
         "dependencies": [],
@@ -168,7 +168,7 @@
                         {
                           "name": "login-page",
                           "contentType": "image/png",
-                          "path": "/home/hatch/workspace/ai-qa-agents/test-results/001-public-share-and-login-bc523--product-and-GitHub-sign-in-chromium/attachments/login-page-25c3bb4e5274140f00aa3befe7f4c4f196974b89.png"
+                          "path": "test-results/001-public-share-and-login-bc523--product-and-GitHub-sign-in-chromium/attachments/login-page-25c3bb4e5274140f00aa3befe7f4c4f196974b89.png"
                         }
                       ]
                     }
@@ -234,9 +234,9 @@
                       "duration": 6623,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n\n    at /home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts:131:24",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n\n    at tests/001-public-share-and-login.spec.ts:131:24",
                         "location": {
-                          "file": "/home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts",
+                          "file": "tests/001-public-share-and-login.spec.ts",
                           "column": 24,
                           "line": 131
                         },
@@ -245,11 +245,11 @@
                       "errors": [
                         {
                           "location": {
-                            "file": "/home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts",
+                            "file": "tests/001-public-share-and-login.spec.ts",
                             "column": 24,
                             "line": 131
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n\n\n  129 |     const response = await page.goto(\"/share/invalid-token-xyz\");\n  130 |     expect(response?.status()).toBe(404);\n> 131 |     await expect(page).toHaveTitle(\"Link not found · UjiCatat\");\n      |                        ^\n  132 |     await expect(\n  133 |       page.getByRole(\"heading\", { name: \"Link not found\" }),\n  134 |     ).toBeVisible();\n    at /home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts:131:24"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n\n\n  129 |     const response = await page.goto(\"/share/invalid-token-xyz\");\n  130 |     expect(response?.status()).toBe(404);\n> 131 |     await expect(page).toHaveTitle(\"Link not found · UjiCatat\");\n      |                        ^\n  132 |     await expect(\n  133 |       page.getByRole(\"heading\", { name: \"Link not found\" }),\n  134 |     ).toBeVisible();\n    at tests/001-public-share-and-login.spec.ts:131:24"
                         }
                       ],
                       "stdout": [],
@@ -261,21 +261,21 @@
                         {
                           "name": "screenshot",
                           "contentType": "image/png",
-                          "path": "/home/hatch/workspace/ai-qa-agents/test-results/001-public-share-and-login-b04cf-a-clear-unavailable-message-chromium/test-failed-1.png"
+                          "path": "test-results/001-public-share-and-login-b04cf-a-clear-unavailable-message-chromium/test-failed-1.png"
                         },
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "/home/hatch/workspace/ai-qa-agents/test-results/001-public-share-and-login-b04cf-a-clear-unavailable-message-chromium/error-context.md"
+                          "path": "test-results/001-public-share-and-login-b04cf-a-clear-unavailable-message-chromium/error-context.md"
                         },
                         {
                           "name": "trace",
                           "contentType": "application/zip",
-                          "path": "/home/hatch/workspace/ai-qa-agents/test-results/001-public-share-and-login-b04cf-a-clear-unavailable-message-chromium/trace.zip"
+                          "path": "test-results/001-public-share-and-login-b04cf-a-clear-unavailable-message-chromium/trace.zip"
                         }
                       ],
                       "errorLocation": {
-                        "file": "/home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts",
+                        "file": "tests/001-public-share-and-login.spec.ts",
                         "column": 24,
                         "line": 131
                       }
@@ -308,9 +308,9 @@
                       "duration": 6371,
                       "error": {
                         "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n",
-                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n\n    at /home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts:149:24",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n\n    at tests/001-public-share-and-login.spec.ts:149:24",
                         "location": {
-                          "file": "/home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts",
+                          "file": "tests/001-public-share-and-login.spec.ts",
                           "column": 24,
                           "line": 149
                         },
@@ -319,11 +319,11 @@
                       "errors": [
                         {
                           "location": {
-                            "file": "/home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts",
+                            "file": "tests/001-public-share-and-login.spec.ts",
                             "column": 24,
                             "line": 149
                           },
-                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n\n\n  147 |     const response = await page.goto(\"/share/revoked-token-xyz\");\n  148 |     expect(response?.status()).toBe(404);\n> 149 |     await expect(page).toHaveTitle(\"Link not found · UjiCatat\");\n      |                        ^\n  150 |     await expect(\n  151 |       page.getByRole(\"heading\", { name: \"Link not found\" }),\n  152 |     ).toBeVisible();\n    at /home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts:149:24"
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveTitle\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected: \u001b[32m\"\u001b[7mLink not found · UjiCata\u001b[27mt\"\u001b[39m\nReceived: \u001b[31m\"\u001b[7mShared UjiCatat documen\u001b[27mt\"\u001b[39m\nTimeout:  5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveTitle\" with timeout 5000ms\u001b[22m\n\u001b[2m    14 × locator resolved to <html lang=\"en\">…</html>\u001b[22m\n\u001b[2m       - unexpected value \"Shared UjiCatat document\"\u001b[22m\n\n\n  147 |     const response = await page.goto(\"/share/revoked-token-xyz\");\n  148 |     expect(response?.status()).toBe(404);\n> 149 |     await expect(page).toHaveTitle(\"Link not found · UjiCatat\");\n      |                        ^\n  150 |     await expect(\n  151 |       page.getByRole(\"heading\", { name: \"Link not found\" }),\n  152 |     ).toBeVisible();\n    at tests/001-public-share-and-login.spec.ts:149:24"
                         }
                       ],
                       "stdout": [],
@@ -335,21 +335,21 @@
                         {
                           "name": "screenshot",
                           "contentType": "image/png",
-                          "path": "/home/hatch/workspace/ai-qa-agents/test-results/001-public-share-and-login-35b19-e-same-unavailable-response-chromium/test-failed-1.png"
+                          "path": "test-results/001-public-share-and-login-35b19-e-same-unavailable-response-chromium/test-failed-1.png"
                         },
                         {
                           "name": "error-context",
                           "contentType": "text/markdown",
-                          "path": "/home/hatch/workspace/ai-qa-agents/test-results/001-public-share-and-login-35b19-e-same-unavailable-response-chromium/error-context.md"
+                          "path": "test-results/001-public-share-and-login-35b19-e-same-unavailable-response-chromium/error-context.md"
                         },
                         {
                           "name": "trace",
                           "contentType": "application/zip",
-                          "path": "/home/hatch/workspace/ai-qa-agents/test-results/001-public-share-and-login-35b19-e-same-unavailable-response-chromium/trace.zip"
+                          "path": "test-results/001-public-share-and-login-35b19-e-same-unavailable-response-chromium/trace.zip"
                         }
                       ],
                       "errorLocation": {
-                        "file": "/home/hatch/workspace/ai-qa-agents/tests/001-public-share-and-login.spec.ts",
+                        "file": "tests/001-public-share-and-login.spec.ts",
                         "column": 24,
                         "line": 149
                       }

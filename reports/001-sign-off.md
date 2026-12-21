@@ -50,7 +50,11 @@ in production at any point.
     hydrated browser title `UjiCatat`.
 - Evidence: [evidence/generator-run.txt](../evidence/generator-run.txt),
   [evidence/login-page.png](../evidence/login-page.png) (signed-out login
-  page, captured by S2).
+  page, captured by S2),
+  [evidence/invalid-share-link.png](../evidence/invalid-share-link.png)
+  (invalid share link page: "Link not found" heading and unavailable
+  message, no data exposed; captured read-only, signed out, status
+  `404`, hydrated title `Shared UjiCatat document`, the S4/S5 bug).
 
 ### Heal decisions
 
